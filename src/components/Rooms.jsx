@@ -42,8 +42,7 @@ function RoomModal({ room, onClose }) {
 
         <div className="modal-info">
           <span className="room-tier">{room.tier} · Room {room.id}</span>
-          <h3>{room.name}</h3>
-          <p className="room-desc">{room.desc}</p>
+          <span className="room-view-modal">{room.view}</span>
           <a
             href={WHATSAPP_URL}
             target="_blank"
@@ -68,13 +67,12 @@ function RoomCard({ room, index, onOpen }) {
       <div className="room-photos" onClick={() => onOpen(room)}>
         <img src={room.photos[0]} alt={room.name} loading="lazy" />
         <span className="room-id">Room {room.id}</span>
+        <span className="room-view">{room.view}</span>
         <span className="room-photos-count">{room.photos.length} photos</span>
         <div className="room-hover-hint">View Gallery</div>
       </div>
       <div className="room-body" onClick={() => onOpen(room)}>
         <span className="room-tier">{room.tier}</span>
-        <h3>{room.name}</h3>
-        <p className="room-desc">{room.desc}</p>
       </div>
     </Reveal>
   )

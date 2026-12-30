@@ -8,13 +8,11 @@ export default function Hero() {
         <source src={HERO_VIDEO_MOV} type="video/quicktime" />
       </video>
       <div className="hero-inner">
-        <p className="eyebrow hero-anim hero-anim-1">Est. 1987 &nbsp;·&nbsp; Mountain Sanctuary, Jolikote</p>
+        <p className="eyebrow hero-anim hero-anim-1"> &nbsp;·&nbsp;</p>
         <h1 className="hero-anim hero-anim-2">
-          Relax
-          <br />
-          <em>Rejuvenate, Remember</em>
+          Relax Rejuvenate, Remember
         </h1>
-        <p className="sub hero-anim hero-anim-3">A Private Retreat Beyond Time</p>
+        <p className="sub hero-anim hero-anim-3"></p>
       </div>
       <div className="scroll-hint hero-anim hero-anim-4">Scroll</div>
     </section>

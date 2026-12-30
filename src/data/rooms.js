@@ -14,10 +14,11 @@ export const ROOMS = [
     size: '52 m²',
     price: '₹18,500',
     desc: 'A sun-drenched retreat with a private balcony overlooking the infinity edge.',
+    view: 'Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795945978/IMG_3461_1.jpg',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795945957/IMG_3465_1.jpg',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795945918/IMG_3516_1.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798649522/WhatsApp_Image_2026-12-30_at_10.14.30_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798649541/WhatsApp_Image_2026-12-30_at_10.14.31_PM_2.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798649543/WhatsApp_Image_2026-12-30_at_10.14.31_PM_1.jpg',
     ),
   },
   {
@@ -28,10 +29,11 @@ export const ROOMS = [
     size: '55 m²',
     price: '₹19,900',
     desc: 'Champagne-toned interiors, a deep soaking tub and garden-facing windows.',
+    view: 'Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795946463/IMG_3586.jpg',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795946510/IMG_3622.jpg',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795946489/IMG_3626.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798649772/WhatsApp_Image_2026-12-30_at_10.24.18_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798649772/WhatsApp_Image_2026-12-30_at_10.24.19_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798649772/WhatsApp_Image_2026-12-30_at_10.24.18_PM_1.jpg',
     ),
   },
   {
@@ -42,10 +44,11 @@ export const ROOMS = [
     size: '58 m²',
     price: '₹21,400',
     desc: 'A generous suite with a separate reading nook and rainfall shower.',
+    view: 'Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795946697/IMG_3403.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795946683/IMG_3427.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795946655/IMG_3442.heic',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798649936/WhatsApp_Image_2026-12-30_at_10.28.15_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798649936/WhatsApp_Image_2026-12-30_at_10.28.16_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798649936/WhatsApp_Image_2026-12-30_at_10.28.15_PM_1.jpg',
     ),
   },
   {
@@ -56,10 +59,11 @@ export const ROOMS = [
     size: '68 m²',
     price: '₹28,900',
     desc: 'Floor-to-ceiling glass framing the lagoon, with a private terrace lounge.',
+    view: 'Non-Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795946950/IMG_3253.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795946921/IMG_3244.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795946921/IMG_3244.heic',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650126/WhatsApp_Image_2026-12-30_at_10.31.20_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650125/WhatsApp_Image_2026-12-30_at_10.31.20_PM_1.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650125/WhatsApp_Image_2026-12-30_at_10.31.20_PM_2.jpg',
     ),
   },
   {
@@ -70,10 +74,11 @@ export const ROOMS = [
     size: '66 m²',
     price: '₹28,900',
     desc: 'Dusky plum accents, ambient candlelight and a marble-clad ensuite.',
+    view: 'Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947053/IMG_3428.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947029/IMG_3440.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947041/IMG_3435.heic',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650270/WhatsApp_Image_2026-12-30_at_10.33.45_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650269/WhatsApp_Image_2026-12-30_at_10.33.45_PM_1.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650269/WhatsApp_Image_2026-12-30_at_10.33.45_PM_2.jpg',
     ),
   },
   {
@@ -84,10 +89,11 @@ export const ROOMS = [
     size: '72 m²',
     price: '₹31,500',
     desc: 'A serene green-toned sanctuary with a daybed and garden outlook.',
+    view: 'Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947193/IMG_3354.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947156/IMG_3352.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947177/IMG_3374.heic',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650419/WhatsApp_Image_2026-12-30_at_10.36.14_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650417/WhatsApp_Image_2026-12-30_at_10.36.14_PM_1.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650416/WhatsApp_Image_2026-12-30_at_10.36.14_PM_2.jpg',
     ),
   },
   {
@@ -98,10 +104,11 @@ export const ROOMS = [
     size: '69 m²',
     price: '₹30,200',
     desc: 'Soft rose marble, sheer drapery and a private balcony for sunset rituals.',
+    view: 'Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947328/IMG_3301.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947314/IMG_3312.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947302/IMG_3326.heic',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650543/WhatsApp_Image_2026-12-30_at_10.38.22_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650544/WhatsApp_Image_2026-12-30_at_10.38.22_PM_1.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650543/WhatsApp_Image_2026-12-30_at_10.38.23_PM.jpg',
     ),
   },
   {
@@ -112,10 +119,11 @@ export const ROOMS = [
     size: '70 m²',
     price: '₹31,500',
     desc: 'A crescent-shaped reading alcove beneath a vaulted, hand-painted ceiling.',
+    view: 'Non-Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947444/IMG_3274.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947431/IMG_3283.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947417/IMG_3298.heic',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650670/WhatsApp_Image_2026-12-30_at_10.40.39_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650669/WhatsApp_Image_2026-12-30_at_10.40.39_PM_1.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650671/WhatsApp_Image_2026-12-30_at_10.40.40_PM.jpg',
     ),
   },
   {
@@ -126,10 +134,11 @@ export const ROOMS = [
     size: '94 m²',
     price: '₹48,000',
     desc: 'A penthouse-level royal suite with a private plunge pool and 360° views.',
+    view: 'Non-Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947569/IMG_3090.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947543/IMG_3102.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947556/IMG_3127.heic',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650823/WhatsApp_Image_2026-12-30_at_10.42.59_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650822/WhatsApp_Image_2026-12-30_at_10.42.59_PM_1.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798650824/WhatsApp_Image_2026-12-30_at_10.42.59_PM_2.jpg',
     ),
   },
   {
@@ -140,10 +149,11 @@ export const ROOMS = [
     size: '96 m²',
     price: '₹52,000',
     desc: 'Warm saffron tones, a double-height living room and personal butler.',
+    view: 'Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947688/IMG_3141.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947676/IMG_3143.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947662/IMG_3177.heic',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798651049/WhatsApp_Image_2026-12-30_at_10.46.16_PM_1.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798651050/WhatsApp_Image_2026-12-30_at_10.46.16_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798651050/WhatsApp_Image_2026-12-30_at_10.46.17_PM.jpg',
     ),
   },
   {
@@ -154,10 +164,11 @@ export const ROOMS = [
     size: '110 m²',
     price: '₹68,000',
     desc: 'Our crown jewel — a private terrace, champagne bar and dedicated chef.',
+    view: 'Mountain View',
     photos: img(
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947848/IMG_3188.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947836/IMG_3198.heic',
-      'https://res.cloudinary.com/oregalqa/image/upload/v1795947818/IMG_3220.heic',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798651192/WhatsApp_Image_2026-12-30_at_10.49.12_PM.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798651191/WhatsApp_Image_2026-12-30_at_10.49.12_PM_1.jpg',
+      'https://res.cloudinary.com/oregalqa/image/upload/v1798651190/WhatsApp_Image_2026-12-30_at_10.49.12_PM_2.jpg',
     ),
   },
 ]

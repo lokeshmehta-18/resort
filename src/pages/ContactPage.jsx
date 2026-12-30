@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import Reveal from '../components/Reveal'
@@ -16,13 +17,37 @@ const CONTACTS = [
   },
   {
     title: 'Phone',
-    lines: ['+91 82738 89009'],
-    href: 'tel:+918273889009',
+    lines: ['+91 84455 91138'],
+    href: 'tel:+918445591138',
     icon: 'M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z',
+  },
+  {
+    title: 'Address',
+    lines: ['Chopra, Bus Gaon Road,', 'Jolikote, Nainital,', 'Uttarakhand'],
+    icon: 'M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z',
   },
 ]
 
 export default function ContactPage() {
+  const [formData, setFormData] = useState({
+    name: '',
+    checkIn: '',
+    checkOut: '',
+    persons: '',
+    mobile: ''
+  })
+
+  const handleSubmit = (e) => {
+    e.preventDefault()
+    const message = `New Booking Enquiry%0A%0AName: ${formData.name}%0ACheck-in: ${formData.checkIn}%0ACheck-out: ${formData.checkOut}%0ANumber of Persons: ${formData.persons}%0AMobile: ${formData.mobile}`
+    const whatsappUrl = `https://wa.me/918273889009?text=${message}`
+    window.open(whatsappUrl, '_blank')
+  }
+
+  const handleChange = (e) => {
+    setFormData({ ...formData, [e.target.name]: e.target.value })
+  }
+
   return (
     <>
       <Navbar />
@@ -76,7 +101,7 @@ export default function ContactPage() {
                 <>
                   <svg className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
                     <path d={c.icon} />
-                    {c.title === 'Location' && <circle cx="12" cy="10" r="2.5" />}
+                    {c.title === 'Address' && <circle cx="12" cy="10" r="2.5" />}
                   </svg>
                   <h3>{c.title}</h3>
                   {c.lines.map((l) => <p key={l}>{l}</p>)}
@@ -97,6 +122,85 @@ export default function ContactPage() {
                 </Reveal>
               )
             })}
+          </div>
+        </section>
+
+        <section className="section booking-form-section">
+          <div className="center">
+            <Reveal><span className="eyebrow">Book Your Stay</span></Reveal>
+            <Reveal delay={0.1}>
+              <h2>Make a Reservation</h2>
+            </Reveal>
+            <Reveal delay={0.2}>
+              <form className="booking-form" onSubmit={handleSubmit}>
+                <div className="form-group">
+                  <label htmlFor="name">Your Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    value={formData.name}
+                    onChange={handleChange}
+                    required
+                    placeholder="Enter your full name"
+                  />
+                </div>
+                <div className="form-row">
+                  <div className="form-group">
+                    <label htmlFor="checkIn">Check-in Date</label>
+                    <input
+                      type="date"
+                      id="checkIn"
+                      name="checkIn"
+                      value={formData.checkIn}
+                      onChange={handleChange}
+                      required
+                    />
+                  </div>
+                  <div className="form-group">
+                    <label htmlFor="checkOut">Check-out Date</label>
+                    <input
+                      type="date"
+                      id="checkOut"
+                      name="checkOut"
+                      value={formData.checkOut}
+                      onChange={handleChange}
+                      required
+                    />
+                  </div>
+                </div>
+                <div className="form-row">
+                  <div className="form-group">
+                    <label htmlFor="persons">Number of Persons</label>
+                    <input
+                      type="number"
+                      id="persons"
+                      name="persons"
+                      value={formData.persons}
+                      onChange={handleChange}
+                      required
+                      min="1"
+                      placeholder="Enter number of guests"
+                    />
+                  </div>
+                  <div className="form-group">
+                    <label htmlFor="mobile">Mobile Number</label>
+                    <input
+                      type="tel"
+                      id="mobile"
+                      name="mobile"
+                      value={formData.mobile}
+                      onChange={handleChange}
+                      required
+                      placeholder="Enter your mobile number"
+                    />
+                  </div>
+                </div>
+                <button type="submit" className="btn">
+                  Send via WhatsApp
+                </button>
+              </form>
+            </Reveal>
           </div>
         </section>
 
