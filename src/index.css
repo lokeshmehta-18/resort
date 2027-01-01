@@ -201,7 +201,7 @@ h2 {
 
 /* ---------- PAGE HEADER ---------- */
 .page-header {
-  background: var(--black-dark); color: var(--white);
+  background: var(--black); color: var(--white);
   text-align: center; padding: 11rem 6vw 5rem; position: relative; overflow: hidden;
 }
 .page-header::before {
@@ -216,7 +216,6 @@ h2 {
   font-family: 'Cormorant Garamond', serif; font-weight: 300;
   color: var(--gold); font-size: clamp(2.6rem, 6vw, 4.6rem);
   letter-spacing: .04em; margin: 1.2rem 0 1rem;
-  line-height: 1.2;
 }
 .page-header p {
   max-width: 620px; margin: 0 auto; color: rgba(255,255,255,.72);

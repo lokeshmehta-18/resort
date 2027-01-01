@@ -9,7 +9,12 @@ export default function RoomsPage() {
       <main>
         <header className="page-header">
           <span className="eyebrow">Stay With Us</span>
-          <h1>Relax.<br />Rejuvenate.Remember</h1>
+          <h1>Rooms &amp; Suites</h1>
+          <p>
+            Twelve sanctuaries above the sea — from intimate deluxe rooms to
+            penthouse royal suites. Each one curated for absolute comfort.
+          </p>
+          <div className="rule" />
         </header>
         <Rooms showHeader={false} />
       </main>
