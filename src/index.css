@@ -26,13 +26,13 @@ nav {
   position: fixed; inset: 0 0 auto 0; z-index: 50;
   display: flex; align-items: center; justify-content: space-between;
   padding: 1.6rem 5vw;
-  transition: background .5s ease, padding .5s ease, box-shadow .5s ease;
-}
-nav.scrolled {
   background: rgba(0, 0, 0, .92);
   backdrop-filter: blur(14px);
-  padding: 1rem 5vw;
   box-shadow: 0 1px 0 rgba(230, 203, 139, .15);
+  transition: padding .5s ease;
+}
+nav.scrolled {
+  padding: 1rem 5vw;
 }
 .logo {
   font-family: 'Cormorant Garamond', serif;
@@ -98,7 +98,7 @@ section[id] { scroll-margin-top: 90px; }
   font-size: clamp(2.8rem, 7vw, 6rem);
   line-height: 1.08; letter-spacing: .04em;
   text-shadow: 0 4px 40px rgba(0,0,0,.45);
-  margin-top: -2rem;
+  margin-top: -4rem;
 }
 .hero h1 em { font-style: italic; font-weight: 400; }
 .hero .sub {
