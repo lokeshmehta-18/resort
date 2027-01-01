@@ -54,9 +54,7 @@ export default function ContactPage() {
       <main>
         <header className="page-header">
           <span className="eyebrow">Get In Touch</span>
-          <h1>Contact Us</h1>
-          <p>We would love to hear from you — for bookings, celebrations, or simply to share the magic of Golden Petal.</p>
-          <div className="rule" />
+          <h1>Relax.<br />Rejuvenate.Remember</h1>
         </header>
 
         <section className="section contact-body">
