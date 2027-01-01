@@ -10,7 +10,7 @@ export default function Hero() {
       <div className="hero-inner">
         <p className="eyebrow hero-anim hero-anim-1"> &nbsp;·&nbsp;</p>
         <h1 className="hero-anim hero-anim-2">
-          Relax Rejuvenate, Remember
+          Relax.Rejuvenate.Remember
         </h1>
         <p className="sub hero-anim hero-anim-3"></p>
       </div>

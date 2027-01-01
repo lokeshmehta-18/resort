@@ -59,7 +59,7 @@ export const ROOMS = [
     size: '68 m²',
     price: '₹28,900',
     desc: 'Floor-to-ceiling glass framing the lagoon, with a private terrace lounge.',
-    view: 'Non-Mountain View',
+    view: 'Side View',
     photos: img(
       'https://res.cloudinary.com/oregalqa/image/upload/v1798650126/WhatsApp_Image_2026-12-30_at_10.31.20_PM.jpg',
       'https://res.cloudinary.com/oregalqa/image/upload/v1798650125/WhatsApp_Image_2026-12-30_at_10.31.20_PM_1.jpg',
@@ -119,7 +119,7 @@ export const ROOMS = [
     size: '70 m²',
     price: '₹31,500',
     desc: 'A crescent-shaped reading alcove beneath a vaulted, hand-painted ceiling.',
-    view: 'Non-Mountain View',
+    view: 'Side View',
     photos: img(
       'https://res.cloudinary.com/oregalqa/image/upload/v1798650670/WhatsApp_Image_2026-12-30_at_10.40.39_PM.jpg',
       'https://res.cloudinary.com/oregalqa/image/upload/v1798650669/WhatsApp_Image_2026-12-30_at_10.40.39_PM_1.jpg',
@@ -134,7 +134,7 @@ export const ROOMS = [
     size: '94 m²',
     price: '₹48,000',
     desc: 'A penthouse-level royal suite with a private plunge pool and 360° views.',
-    view: 'Non-Mountain View',
+    view: 'Side View',
     photos: img(
       'https://res.cloudinary.com/oregalqa/image/upload/v1798650823/WhatsApp_Image_2026-12-30_at_10.42.59_PM.jpg',
       'https://res.cloudinary.com/oregalqa/image/upload/v1798650822/WhatsApp_Image_2026-12-30_at_10.42.59_PM_1.jpg',
