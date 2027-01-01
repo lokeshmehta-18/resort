@@ -133,7 +133,7 @@ section[id] { scroll-margin-top: 90px; }
 .section-dark { background: var(--white); color: var(--black); }
 .center { text-align: center; }
 .eyebrow {
-  color: var(--gold-deep); letter-spacing: .5em; text-transform: uppercase;
+  color: var(--black); letter-spacing: .5em; text-transform: uppercase;
   font-size: .72rem; font-weight: 400; margin-bottom: 1.4rem;
   display: block;
 }
@@ -211,16 +211,17 @@ h2 {
     linear-gradient(to bottom, rgba(0,0,0,.02), rgba(0,0,0,.05));
 }
 .page-header > * { position: relative; }
+.page-header .eyebrow { color: var(--black); }
 .page-header h1 {
   font-family: 'Cormorant Garamond', serif; font-weight: 300;
   color: var(--black); font-size: clamp(2.6rem, 6vw, 4.6rem);
   letter-spacing: .04em; margin: 1.2rem 0 1rem;
 }
 .page-header p {
-  max-width: 620px; margin: 0 auto; color: rgba(255,255,255,.72);
+  max-width: 620px; margin: 0 auto; color: var(--text-muted);
   font-size: .98rem; line-height: 1.9; letter-spacing: .04em;
 }
-.page-header .rule { margin-top: 2rem; }
+.page-header .rule { margin-top: 2rem; background: linear-gradient(90deg, transparent, var(--gold-deep), transparent); }
 
 /* ---------- ROOMS ---------- */
 .rooms { position: relative; padding-top: 5rem; }
